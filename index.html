@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue de produits </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="entete">
+        <h1>Catalogue de produits</h1>
+        
+    </header>
+
+    <main>
+        <!-- Barre de filtres -->
+        <section class="filtres">
+            <div class="filtres-groupes">
+                <div class="filtre-categorie">
+                    <span class="filtre-label">Categorie :</span>
+                    <button class="btn-filtre actif" data-categorie="tous">Tous</button>
+                    <button class="btn-filtre" data-categorie="electronique">Electronique</button>
+                    <button class="btn-filtre" data-categorie="vetements">Vetements</button>
+                    <button class="btn-filtre" data-categorie="alimentation">Alimentation</button>
+                    <button class="btn-filtre" data-categorie="maison">Maison</button>
+                </div>
+                <div class="filtre-prix">
+                    <label for="prix-max" class="filtre-label">Prix max (FCFA) :</label>
+                    <input type="number" id="prix-max" placeholder="Ex: 50000" min="0">
+                </div>
+            </div>
+            <div class="filtre-actions">
+                <button class="btn-action" id="btn-reduction">Appliquer -10%</button>
+                <button class="btn-action" id="btn-tri-croissant">Tri croissant</button>
+                <button class="btn-action" id="btn-tri-decroissant">Tri decroissant</button>
+                <button class="btn-action" id="btn-reinitialiser">Reinitialiser</button>
+            </div>
+        </section>
+
+        <!-- Encart de synthese -->
+        <section class="synthese">
+            <div class="carte-synthese">
+                <span class="synthese-label">Produits affiches</span>
+                <span class="synthese-valeur" id="nb-produits">0</span>
+            </div>
+            <div class="carte-synthese">
+                <span class="synthese-label">Valeur totale du stock</span>
+                <span class="synthese-valeur" id="valeur-stock">0 FCFA</span>
+            </div>
+        </section>
+
+        <!-- Grille des produits -->
+        <section class="grille-produits">
+            <div id="sortie">
+                <!--  Le JavaScript ecrit ici -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="pied">
+        <p>Thomas ISSOKO - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
