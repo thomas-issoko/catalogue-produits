@@ -188,7 +188,7 @@ function mettreAJourBoutonsFiltres(categorieActive) {
     }
 }
 
-// === GESTION DES EVENEMENTS ===
+// === GESTION DES EVENEMENTS ==
 
 document.addEventListener("DOMContentLoaded", function() {
     // Affichage initial
