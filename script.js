@@ -188,7 +188,7 @@ function mettreAJourBoutonsFiltres(categorieActive) {
     }
 }
 
-// ==== GESTION DES EVENEMENTS (Semaine 10 - DOM complet) =====
+// === GESTION DES EVENEMENTS (Semaine 10 - DOM complet) =====
 
 document.addEventListener("DOMContentLoaded", function() {
     // Affichage initial
